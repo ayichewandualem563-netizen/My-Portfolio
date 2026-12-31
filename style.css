@@ -1,237 +1,182 @@
+/* General Style */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+html {
     scroll-behavior: smooth;
 }
 
 body {
     font-family: Arial, sans-serif;
-    background: #f4f6f9;
-    color: #333;
+    background: #f4f6fa;
+    color: #14213d;
     line-height: 1.6;
 }
 
 /* Header */
-
 header {
     background: #14213d;
-    color: white;
-    padding: 20px 8%;
+    padding: 18px 7%;
+}
+
+.navbar {
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
 }
 
-header h2 {
-    color: #00d4ff;
+.navbar h1 {
+    color: #fca311;
+    font-size: 28px;
 }
 
-nav a {
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar a {
     color: white;
     text-decoration: none;
-    margin: 10px;
-    font-weight: bold;
+    font-size: 16px;
 }
 
-nav a:hover {
-    color: #00d4ff;
+.navbar a:hover {
+    color: #fca311;
 }
 
-/* Home Section */
-
+/* Home */
 #home {
-    min-height: 450px;
-    background: linear-gradient(135deg, #14213d, #0077b6);
-    color: white;
     text-align: center;
-    padding: 130px 20px;
+    padding: 100px 20px;
+    background: #14213d;
+    color: white;
 }
 
-#home h1 {
+#home h2 {
     font-size: 40px;
-    margin-bottom: 15px;
+    margin-bottom: 20px;
 }
 
-#home h3 {
-    color: #00d4ff;
-    margin-bottom: 15px;
+#home p {
+    font-size: 18px;
+    margin-bottom: 30px;
 }
 
-#home a {
+.main-button {
     display: inline-block;
-    margin-top: 25px;
-    padding: 12px 25px;
-    background: #00d4ff;
+    background: #fca311;
     color: #14213d;
+    padding: 14px 25px;
+    border-radius: 8px;
     text-decoration: none;
-    border-radius: 25px;
     font-weight: bold;
 }
 
-/* General Sections */
-
-section {
-    padding: 65px 10%;
+/* Services */
+#services {
+    padding: 70px 7%;
     text-align: center;
 }
 
-section h2 {
-    color: #0077b6;
-    font-size: 30px;
-    margin-bottom: 25px;
+#services > h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
 }
 
-/* Skills */
-
-#skills p {
-    display: inline-block;
-    background: #14213d;
-    color: white;
-    padding: 12px 25px;
-    margin: 8px;
-    border-radius: 8px;
+.section-description {
+    color: #666;
+    margin-bottom: 40px;
 }
 
-/* Projects */
-
-#projects div {
-    background: white;
-    padding: 25px;
-    margin: 20px auto;
-    max-width: 500px;
-    border-radius: 12px;
-    box-shadow: 0 3px 10px #ccc;
-}
-
-/* Contact */
-
-#contact {
-    background: #e3f2fd;
-}
-
-/* Footer */
-
-footer {
-    background: #14213d;
-    color: white;
-    text-align: center;
-    padding: 20px;
-}
-
-/* Mobile Design */
-
-@media (max-width: 600px) {
-
-    header {
-        flex-direction: column;
-        gap: 15px;
-    }
-
-    nav a {
-        display: inline-block;
-        font-size: 13px;
-        margin: 5px;
-    }
-
-    #home h1 {
-        font-size: 28px;
-    }
-
-    section {
-        padding: 45px 15px;
-    }
-}
-/* Advertisement Design */
-
-.advertisement-container {
-display: grid;
-grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-gap: 25px;
-padding: 30px;
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
 }
 
 .ad-card {
-background: white;
-padding: 25px;
-border-radius: 15px;
-box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-text-align: center;
-transition: 0.3s;
-}
-
-.ad-card:hover {
-transform: translateY(-8px);
-box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    background: white;
+    padding: 35px 20px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
 }
 
 .ad-card h3 {
-color: #14213d;
-margin-bottom: 15px;
+    font-size: 25px;
+    margin-bottom: 20px;
 }
 
 .ad-card p {
-color: #555;
-line-height: 1.6;
+    color: #666;
+    font-size: 17px;
+    margin-bottom: 25px;
 }
 
 .ad-card button {
-background: #14213d;
-color: white;
-border: none;
-padding: 12px 25px;
-border-radius: 8px;
-cursor: pointer;
-margin-top: 15px;
+    background: #fca311;
+    color: #14213d;
+    border: none;
+    padding: 13px 30px;
+    border-radius: 10px;
+    font-size: 17px;
+    cursor: pointer;
 }
 
 .ad-card button:hover {
-background: #fca311;
-color: #14213d;
+    background: #14213d;
+    color: white;
 }
-/* Advertisement Details */
 
+/* Read More Details */
 .ad-details {
     display: none;
     background: white;
-    padding: 30px;
-    margin: 30px auto;
-    max-width: 600px;
-    border-radius: 15px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-    text-align: center;
+    padding: 35px;
+    margin: 40px auto;
+    max-width: 650px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
 }
 
 .ad-details h2 {
-    color: #14213d;
+    margin-bottom: 20px;
 }
 
 .ad-details p {
-    color: #555;
-    line-height: 1.8;
+    color: #666;
+    margin-bottom: 15px;
 }
 
 .ad-details button {
     background: #14213d;
     color: white;
-    padding: 12px 25px;
+    padding: 13px 35px;
     border: none;
-    border-radius: 8px;
+    border-radius: 10px;
     cursor: pointer;
 }
-/* Contact Section */
 
+/* Contact */
 #contact {
-    padding: 60px 20px;
-    background: #f4f6fa;
+    padding: 70px 20px;
     text-align: center;
+    background: #e9edf5;
 }
 
 #contact h2 {
-    color: #14213d;
-    font-size: 35px;
-    margin-bottom: 30px;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+#contact p {
+    color: #666;
+    margin-bottom: 25px;
 }
 
 #contactForm {
@@ -240,7 +185,7 @@ color: #14213d;
     margin: auto;
     padding: 30px;
     border-radius: 15px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
 }
 
 #contactForm input,
@@ -251,7 +196,7 @@ color: #14213d;
     border: 1px solid #ccc;
     border-radius: 8px;
     font-size: 16px;
-    box-sizing: border-box;
+    font-family: Arial, sans-serif;
 }
 
 #contactForm textarea {
@@ -272,4 +217,46 @@ color: #14213d;
 #contactForm button:hover {
     background: #fca311;
     color: #14213d;
+}
+
+/* Footer */
+footer {
+    background: #14213d;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+    font-size: 18px;
+}
+
+footer p {
+    margin: 8px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    #home h2 {
+        font-size: 30px;
+    }
+
+    .services-container {
+        grid-template-columns: 1fr;
+    }
+
+    #services > h2,
+    #contact h2 {
+        font-size: 30px;
+    }
+
 }
