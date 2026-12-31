@@ -46,3 +46,15 @@ readMoreButtons.forEach(button => {
 
     });
 });
+document.querySelectorAll(".ad-card button")
+.forEach(function(button) {
+
+    button.addEventListener("click", function() {
+
+        let title = this.parentElement.querySelector("h3").innerText;
+
+        alert("Welcome to " + title);
+
+    });
+
+});
