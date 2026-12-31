@@ -1,39 +1,31 @@
-// Welcome message
 document.addEventListener("DOMContentLoaded", function () {
 
+    // Welcome message
     console.log("Welcome to My Portfolio!");
 
     // Update copyright year
-    const footer = document.querySelector("footer p");
+    const year = document.getElementById("year");
 
-    if (footer) {
-        const year = new Date().getFullYear();
-        footer.textContent =
-            "Copyright © " + year + " My Portfolio";
+    if (year) {
+        year.textContent = new Date().getFullYear();
     }
 
-    // Explore More button
-    const exploreButton =
-        document.querySelector("#home a");
+    // Contact Form
+    const contactForm = document.getElementById("contactForm");
 
-    if (exploreButton) {
-        exploreButton.addEventListener("click", function () {
-            console.log("Welcome to About Me section!");
-        // Contact Form
-const contactForm = document.getElementById("contactForm");
+    if (contactForm) {
 
-if (contactForm) {
+        contactForm.addEventListener("submit", function (event) {
 
-    contactForm.addEventListener("submit", function(event) {
+            event.preventDefault();
 
-        event.preventDefault();
+            const name = document.getElementById("name").value;
 
-        const name = document.getElementById("name").value;
+            alert("Thank you " + name + "! Your message has been received.");
 
-        alert("Thank you " + name + "! Your message has been received.");
+            contactForm.reset();
 
-        contactForm.reset();
-
+        });
 
     }
 
