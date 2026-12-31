@@ -30,3 +30,19 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 });
+// Read More Button Function
+const readMoreButtons = document.querySelectorAll(".ad-card button");
+
+readMoreButtons.forEach(button => {
+    button.addEventListener("click", function() {
+
+        const card = this.closest(".ad-card");
+
+        const title = card.querySelector("h3").textContent;
+        const description = card.querySelector("p").textContent;
+
+        alert(title + "\n\n" + description +
+        "\n\nMore information will be added soon.");
+
+    });
+});
