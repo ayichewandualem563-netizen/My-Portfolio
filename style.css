@@ -190,3 +190,32 @@ margin-top: 15px;
 background: #fca311;
 color: #14213d;
 }
+/* Advertisement Details */
+
+.ad-details {
+    background: white;
+    padding: 30px;
+    margin: 30px auto;
+    max-width: 600px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.ad-details h2 {
+    color: #14213d;
+}
+
+.ad-details p {
+    color: #555;
+    line-height: 1.8;
+}
+
+.ad-details button {
+    background: #14213d;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
