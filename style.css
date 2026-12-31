@@ -143,3 +143,50 @@ footer {
         padding: 45px 15px;
     }
 }
+/* Advertisement Design */
+
+.advertisement-container {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 25px;
+padding: 30px;
+}
+
+.ad-card {
+background: white;
+padding: 25px;
+border-radius: 15px;
+box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+text-align: center;
+transition: 0.3s;
+}
+
+.ad-card:hover {
+transform: translateY(-8px);
+box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.ad-card h3 {
+color: #14213d;
+margin-bottom: 15px;
+}
+
+.ad-card p {
+color: #555;
+line-height: 1.6;
+}
+
+.ad-card button {
+background: #14213d;
+color: white;
+border: none;
+padding: 12px 25px;
+border-radius: 8px;
+cursor: pointer;
+margin-top: 15px;
+}
+
+.ad-card button:hover {
+background: #fca311;
+color: #14213d;
+}
