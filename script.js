@@ -31,20 +31,64 @@ document.addEventListener("DOMContentLoaded", function () {
 
 });
 // Read More Button Function
-const readMoreButtons = document.querySelectorAll(".ad-card button");
+
+const readMoreButtons =
+document.querySelectorAll(".ad-card button");
+
+const details = {
+
+    "Education":
+    "University announcements, admission information and educational opportunities.",
+
+    "Job Opportunities":
+    "Find job vacancies and employment opportunities.",
+
+    "Business":
+    "Discover business advertisements and commercial services.",
+
+    "Scholarship":
+    "Find local and international scholarship opportunities.",
+
+    "Training":
+    "Discover professional training programs.",
+
+    "Other Services":
+    "Explore different services and announcements."
+
+};
 
 readMoreButtons.forEach(button => {
+
     button.addEventListener("click", function() {
 
         const card = this.closest(".ad-card");
 
-        const title = card.querySelector("h3").textContent;
-        const description = card.querySelector("p").textContent;
+        const title = card.querySelector("h3").innerText;
 
-    const details = {
+        const description = card.querySelector("p").innerText;
 
-    "Education":
-    "University announcements, admission information and educational opportunities.",
+        const box = document.getElementById("ad-details");
+
+        box.innerHTML = `
+            <h2>${title}</h2>
+            <p>${description}</p>
+            <p>${details[title]}</p>
+            <button onclick="closeDetails()">Close</button>
+        `;
+
+        box.hidden = false;
+
+        box.scrollIntoView({
+            behavior: "smooth"
+        });
+
+    });
+
+});
+
+function closeDetails() {
+    document.getElementById("ad-details").hidden = true;
+}
 
     "Job Opportunities":
     "Find job vacancies, employment announcements and career opportunities.",
