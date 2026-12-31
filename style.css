@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+
+header {
+    background: #14213d;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h2 {
+    color: #00d4ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #00d4ff;
+}
+
+/* Home Section */
+
+#home {
+    min-height: 450px;
+    background: linear-gradient(135deg, #14213d, #0077b6);
+    color: white;
+    text-align: center;
+    padding: 130px 20px;
+}
+
+#home h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+#home h3 {
+    color: #00d4ff;
+    margin-bottom: 15px;
+}
+
+#home a {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background: #00d4ff;
+    color: #14213d;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+/* General Sections */
+
+section {
+    padding: 65px 10%;
+    text-align: center;
+}
+
+section h2 {
+    color: #0077b6;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+/* Skills */
+
+#skills p {
+    display: inline-block;
+    background: #14213d;
+    color: white;
+    padding: 12px 25px;
+    margin: 8px;
+    border-radius: 8px;
+}
+
+/* Projects */
+
+#projects div {
+    background: white;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 500px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #ccc;
+}
+
+/* Contact */
+
+#contact {
+    background: #e3f2fd;
+}
+
+/* Footer */
+
+footer {
+    background: #14213d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile Design */
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        display: inline-block;
+        font-size: 13px;
+        margin: 5px;
+    }
+
+    #home h1 {
+        font-size: 28px;
+    }
+
+    section {
+        padding: 45px 15px;
+    }
+}
