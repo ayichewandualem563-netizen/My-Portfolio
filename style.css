@@ -193,7 +193,8 @@ color: #14213d;
 /* Advertisement Details */
 
 .ad-details {
-    background: white;
+    display: none;
+    background: green;
     padding: 30px;
     margin: 30px auto;
     max-width: 600px;
