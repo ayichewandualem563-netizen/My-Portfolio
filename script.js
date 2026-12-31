@@ -36,8 +36,9 @@ const readMoreButtons =
 document.querySelectorAll(".ad-card button");
 
 const details = {
+
     "Education":
-    "University announcements, admission information and educational opportunities.",
+    "University announcements and admission information.",
 
     "Job Opportunities":
     "Find job vacancies and employment opportunities.",
@@ -53,6 +54,7 @@ const details = {
 
     "Other Services":
     "Explore different services and announcements."
+
 };
 
 readMoreButtons.forEach(button => {
@@ -82,6 +84,13 @@ readMoreButtons.forEach(button => {
     });
 
 });
+
+function closeDetails() {
+
+    document.getElementById("ad-details")
+    .style.display = "none";
+
+}
 
 function closeDetails() {
     document.getElementById("ad-details").style.display = "none";
