@@ -41,8 +41,30 @@ readMoreButtons.forEach(button => {
         const title = card.querySelector("h3").textContent;
         const description = card.querySelector("p").textContent;
 
-        alert(title + "\n\n" + description +
-        "\n\nMore information will be added soon.");
+    const details = {
+
+    "Education":
+    "University announcements, admission information and educational opportunities.",
+
+    "Job Opportunities":
+    "Find job vacancies, employment announcements and career opportunities.",
+
+    "Business":
+    "Discover business advertisements, products and commercial services.",
+
+    "Scholarship":
+    "Find local and international scholarship opportunities.",
+
+    "Training":
+    "Discover professional training programs and skill development courses.",
+
+    "Other Services":
+    "Explore different services and important announcements."
+
+};
+
+alert(title + "\n\n" + description +
+"\n\n" + details[title]);
 
     });
 });
