@@ -1,94 +1,67 @@
 document.addEventListener("DOMContentLoaded", function () {
 
-    // Welcome message
-    console.log("Welcome to My Portfolio!");
+    // Read More Button Function
+    const buttons = document.querySelectorAll(".ad-card button");
 
-    // Update copyright year
-    const year = document.getElementById("year");
+    const details = {
+        "Education":
+        "University announcements, admission information and educational opportunities.",
 
-    if (year) {
-        year.textContent = new Date().getFullYear();
-    }
+        "Job Opportunities":
+        "Find job vacancies, employment announcements and career opportunities.",
 
-    // Contact Form
-    const contactForm = document.getElementById("contactForm");
+        "Business":
+        "Discover business advertisements, products and commercial opportunities.",
 
-    if (contactForm) {
+        "Scholarship":
+        "Find local and international scholarship opportunities.",
 
-        contactForm.addEventListener("submit", function (event) {
+        "Training":
+        "Discover professional training programs and skill development opportunities.",
 
-            event.preventDefault();
+        "Other Services":
+        "Explore different services and important announcements."
+    };
 
-            const name = document.getElementById("name").value;
+    buttons.forEach(function(button) {
 
-            alert("Thank you " + name + "! Your message has been received.");
+        button.addEventListener("click", function() {
 
-            contactForm.reset();
+            const card = this.closest(".ad-card");
 
-        });
+            const title = card.querySelector("h3").textContent;
 
-    }
+            const description = card.querySelector("p").textContent;
 
-});
-// Read More Button Function
+            const detailsBox = document.getElementById("ad-details");
 
-const readMoreButtons =
-document.querySelectorAll(".ad-card button");
+            detailsBox.innerHTML = `
+                <h2>${title}</h2>
 
-const details = {
+                <p>${description}</p>
 
-    "Education":
-    "University announcements and admission information.",
+                <p>${details[title]}</p>
 
-    "Job Opportunities":
-    "Find job vacancies and employment opportunities.",
+                <button onclick="closeDetails()">
+                    Close
+                </button>
+            `;
 
-    "Business":
-    "Discover business advertisements and commercial opportunities.",
+            detailsBox.style.display = "block";
 
-    "Scholarship":
-    "Find local and international scholarship opportunities.",
+            detailsBox.scrollIntoView({
+                behavior: "smooth"
+            });
 
-    "Training":
-    "Discover professional training programs.",
-
-    "Other Services":
-    "Explore different services and announcements."
-
-};
-
-readMoreButtons.forEach(button => {
-
-    button.addEventListener("click", function() {
-
-        const card = this.closest(".ad-card");
-
-        const title =
-        card.querySelector("h3").textContent;
-
-        const detailsBox =
-        document.getElementById("ad-details");
-
-        detailsBox.innerHTML = `
-            <h2>${title}</h2>
-            <p>${details[title]}</p>
-            <button onclick="closeDetails()">Close</button>
-        `;
-
-        detailsBox.style.display = "block";
-
-        detailsBox.scrollIntoView({
-            behavior: "smooth"
         });
 
     });
 
 });
 
+// Close Details Function
+function closeDetails() {
 
+    document.getElementById("ad-details").style.display = "none";
 
-alert(title + "\n\n" + description +
-"\n\n" + details[title]);
-
-    });
-});
+}
