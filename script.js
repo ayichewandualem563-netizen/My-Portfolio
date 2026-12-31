@@ -85,34 +85,7 @@ readMoreButtons.forEach(button => {
 
 });
 
-function closeDetails() {
 
-    document.getElementById("ad-details")
-    .style.display = "none";
-
-}
-
-function closeDetails() {
-    document.getElementById("ad-details").style.display = "none";
-}
-}
-
-    "Job Opportunities":
-    "Find job vacancies, employment announcements and career opportunities.",
-
-    "Business":
-    "Discover business advertisements, products and commercial services.",
-
-    "Scholarship":
-    "Find local and international scholarship opportunities.",
-
-    "Training":
-    "Discover professional training programs and skill development courses.",
-
-    "Other Services":
-    "Explore different services and important announcements."
-
-};
 
 alert(title + "\n\n" + description +
 "\n\n" + details[title]);
